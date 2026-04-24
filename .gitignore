@@ -1,0 +1,82 @@
+# =========================
+# Unreal Engine .gitignore
+# =========================
+
+# Build folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Ignore IDE/project files
+.vs/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Crash reports
+*.dmp
+
+# Compiled source files
+*.obj
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Unreal generated files
+*.opensdf
+*.sdf
+*.ipch
+*.pch
+
+# Shader cache
+DerivedDataCache/
+
+# Ignore packaged builds
+WindowsNoEditor/
+LinuxNoEditor/
+MacNoEditor/
+
+# =========================
+# IMPORTANT: IGNORE ASSETS
+# =========================
+
+# Unreal assets (YOU requested this)
+Content/
+
+# Optional: Keep structure but ignore assets
+# !Content/
+# !Content/**/*.uasset
+# (Uncomment above ONLY if you want partial tracking)
+
+# =========================
+# Plugins (optional)
+# =========================
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# =========================
+# Config (KEEP THIS)
+# =========================
+!Config/
+!Source/
+!*.uproject
+
+# Keep essential files
+!*.uplugin
